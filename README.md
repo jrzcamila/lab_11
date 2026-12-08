@@ -4,9 +4,9 @@
 
 ## Identificación (completa antes del primer ejercicio)
 
-- **Nombre y apellido:**
-- **Fecha:**
-- **URL del repositorio:**
+- **Nombre y apellido:** Camila Jerez
+- **Fecha:** 24 de noviembre del 2026
+- **URL del repositorio:** https://github.com/jrzcamila/lab_11.git
 
 ## Objetivos
 
